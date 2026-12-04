@@ -1,0 +1,67 @@
+{
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/blackarch-larper/fastfetch/logo-hd.png",
+    "width": 26,
+    "height": 12,
+    "padding": {
+      "top": 1,
+      "left": 0,
+      "right": 1
+    }
+  },
+  "display": {
+    "separator": " : ",
+    "color": {
+      "keys": "#FF2020",
+      "title": "#FF2020",
+      "output": "#D4D4D4",
+      "separator": "#666666"
+    }
+  },
+  "modules": [
+    {
+      "type": "title"
+    },
+    "separator",
+    {
+      "type": "os",
+      "key": "OS  "
+    },
+    {
+      "type": "de",
+      "key": "DE  "
+    },
+    {
+      "type": "shell",
+      "key": "SH  "
+    },
+    {
+      "type": "cpu",
+      "key": "CPU "
+    },
+    {
+      "type": "gpu",
+      "key": "GPU "
+    },
+    {
+      "type": "memory",
+      "key": "RAM "
+    },
+    {
+      "type": "disk",
+      "key": "DISK",
+      "folders": "/"
+    },
+    {
+      "type": "command",
+      "key": "VPN ",
+      "text": "if command -v tailscale >/dev/null 2>&1 && tailscale ip -4 >/dev/null 2>&1; then printf \"Tailscale (Connected)\"; else printf \"Disconnected / unavailable\"; fi"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[48;2;35;35;35m    \u001b[48;2;120;0;0m    \u001b[48;2;190;0;0m    \u001b[48;2;255;32;32m    \u001b[48;2;100;100;100m    \u001b[48;2;180;180;180m    \u001b[48;2;235;235;235m    \u001b[0m"
+    }
+  ]
+}

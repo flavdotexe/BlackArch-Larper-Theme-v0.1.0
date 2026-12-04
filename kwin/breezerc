@@ -1,0 +1,9 @@
+[Common]
+OutlineEnabled=true
+OutlineIntensity=OutlineMedium
+RoundedCorners=false
+
+[Windeco]
+ButtonSize=ButtonLarge
+DrawBorderOnMaximizedWindows=true
+TitleAlignment=AlignLeft

@@ -1,0 +1,20 @@
+[KFileDialog Settings]
+detailViewIconSize=128
+iconViewIconSize=128
+
+[PlasmaViews][Panel 441]
+floating=1
+shell=org.kde.plasma.desktop
+
+[PlasmaViews][Panel 441][Defaults]
+thickness=48
+
+[PlasmaViews][Panel 465]
+floating=1
+floatingApplets=1
+panelOpacity=2
+shell=org.kde.plasma.desktop
+
+[PlasmaViews][Panel 465][Defaults]
+thickness=34
+
